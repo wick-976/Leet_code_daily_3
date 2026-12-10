@@ -4,7 +4,9 @@ public:
         
 
         stack<int>st;
-
+        //since we decalre the stack as the int datastrcuute we have to store 
+        //the number as integer beacuse initially it was the string so we use stoi function 
+        //to convert it integer 
         for(auto x:tokens)
         {
             if(x=="+"||x=="-"||x=="/"||x=="*")
